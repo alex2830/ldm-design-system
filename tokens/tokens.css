@@ -1,0 +1,40 @@
+/* LDM Design System — design tokens
+   Brand values sampled from the live Logo Design Masters website
+   (logodesignmasters.com): primary CTA blue, Pay-button cyan, logo mark cyan. */
+:root{
+  /* Brand — primary blue (hero CTA) */
+  --ldm-brand-50:#f0f6ff; --ldm-brand-100:#e0edfe; --ldm-brand-200:#bcd7fd;
+  --ldm-brand-300:#8ab8fb; --ldm-brand-400:#4a93f5; --ldm-brand-500:#2b7fec;
+  --ldm-brand-600:#2b7fec; --ldm-brand-700:#1f6ad6; --ldm-brand-800:#1a56ad;
+  --ldm-brand-900:#173f7a;
+  /* Accent — cyan (Pay buttons, highlights) */
+  --ldm-accent-100:#e0f6fe; --ldm-accent-300:#5fd2f8; --ldm-accent-500:#13b8f2;
+  --ldm-accent-600:#0ca3db; --ldm-accent-700:#0b87b5;
+  /* The logo mark itself */
+  --ldm-mark:#1cacde;
+  /* Ink & neutrals (site text colors) */
+  --ldm-ink:#23262b; --ldm-text:#3c414b; --ldm-muted:#6e7480;
+  --ldm-line:#e4e7ec; --ldm-surface:#ffffff; --ldm-soft:#f5f6f8;
+  --ldm-slate:#333a4d;            /* hero overlay / dark sections */
+  --ldm-slate-deep:#262b3a;       /* footer */
+  /* Semantic */
+  --ldm-success:#1e9e62; --ldm-success-bg:#e6f6ee;
+  --ldm-warning:#b7791f; --ldm-warning-bg:#fdf3e0;
+  --ldm-danger:#d64545;  --ldm-danger-bg:#fdecec;
+  --ldm-info:var(--ldm-brand-600); --ldm-info-bg:var(--ldm-brand-50);
+  /* Type */
+  --ldm-font-display:"Poppins",system-ui,sans-serif;
+  --ldm-font-body:"Roboto",system-ui,sans-serif;
+  --ldm-fs-display:3.5rem; --ldm-fs-h1:2.5rem; --ldm-fs-h2:2rem; --ldm-fs-h3:1.5rem;
+  --ldm-fs-h4:1.25rem; --ldm-fs-body:1rem; --ldm-fs-small:.875rem; --ldm-fs-caption:.75rem;
+  --ldm-lh-tight:1.12; --ldm-lh-body:1.6;
+  /* Space (4pt) */
+  --ldm-sp-1:4px; --ldm-sp-2:8px; --ldm-sp-3:12px; --ldm-sp-4:16px; --ldm-sp-5:20px;
+  --ldm-sp-6:24px; --ldm-sp-8:32px; --ldm-sp-10:40px; --ldm-sp-12:48px; --ldm-sp-16:64px;
+  /* Radius & shadow */
+  --ldm-r-sm:6px; --ldm-r-md:10px; --ldm-r-lg:14px; --ldm-r-pill:999px;
+  --ldm-sh-sm:0 1px 2px rgba(35,38,43,.06),0 1px 3px rgba(35,38,43,.1);
+  --ldm-sh-md:0 8px 24px rgba(35,38,43,.12);
+  --ldm-sh-lg:0 20px 48px rgba(35,38,43,.18);
+  --ldm-focus:0 0 0 3px rgba(43,127,236,.35);
+}
