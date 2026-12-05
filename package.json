@@ -1,1 +1,16 @@
-{"author":"Alex Burdier","description":"The Logo Design Masters design system: brand tokens and components extracted from the live LDM website — buttons, pricing cards, service tabs, forms and more, in CSS and React.","keywords":["design-system","css","react","tokens","branding","logo-design-masters"],"license":"MIT","main":"ldm.css","name":"ldm-design-system","version":"1.0.0"}
+{
+  "author": "Alex Burdier",
+  "description": "The Logo Design Masters design system: brand tokens and components extracted from the live LDM website — buttons, pricing cards, service tabs, forms and more, in CSS and React.",
+  "keywords": [
+    "design-system",
+    "css",
+    "react",
+    "tokens",
+    "branding",
+    "logo-design-masters"
+  ],
+  "license": "UNLICENSED",
+  "main": "ldm.css",
+  "name": "ldm-design-system",
+  "version": "1.0.0"
+}

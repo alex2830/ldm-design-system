@@ -43,4 +43,4 @@ Every component consumes tokens only — retheme by editing `tokens/tokens.css`,
 2. **The pricing card is a component, not a page.** Packages change; the pattern shouldn't have to.
 3. **States are part of the design.** Hover, focus, disabled, error — documented per component, inherited by every page.
 
-MIT © Alex Burdier
+© 2026 Alex Camarena Burdier. All rights reserved — see LICENSE.
